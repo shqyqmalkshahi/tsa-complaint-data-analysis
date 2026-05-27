@@ -140,9 +140,11 @@ The communication approach prioritizes:
 
 ## Project Structure
 
-- `.ipynb` → data analysis and visualizations  
-- `.pdf` → full analytical report  
-- `images/` → exported charts and visual outputs  
+- `tsa_complaint_analysis.ipynb` → data analysis and visualizations  
+- `tsa_complaint_report.pdf` → full analytical report  
+- `complaints-by-airports.csv` → datasets
+- `complaints-by-category.csv` → datasets
+- `iata-icao.csv` → datasets
 
 ---
 
